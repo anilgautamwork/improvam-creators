@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improvam — Creator guide &amp; Reel scripts</title>
+<meta name="description" content="See how Improvam helps government exam aspirants practise and revise. Explore real app screens and five Hinglish Reel scripts.">
+<link rel="icon" href="logo-mark.svg">
+<style>
+@font-face{font-family:Sora;src:url(sora.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#101633;background:#fcfbf7;font:clamp(19px,1.55vw,24px)/1.52 Arial,sans-serif}
+header,section,footer{width:min(89%,1180px);margin:auto}
+header,nav,footer,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{padding:22px 0;font: bold 17px Sora,Arial;border-bottom:1px solid #bcbcc6}
+.brand{font-size:28px;letter-spacing:-.06em;gap:8px}
+.brand img{width:34px}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:3px}
+section{padding:clamp(52px,7vw,100px) 0}
+.hero{display:grid;grid-template-columns:1.27fr 1fr;align-items:center;gap:5%;padding:4vw 0 6vw}
+h1,h2,h3,summary,.btn{font-family:Sora,Arial,sans-serif;letter-spacing:-.052em;line-height:1.09;margin:0}
+h1{font-size:clamp(36px,5.75vw,80px)}
+h2{font-size:clamp(40px,5vw,70px);max-width:18em}
+h3,summary{font-size:clamp(26px,2.65vw,40px)}
+em,small{color:#304be0;font-style:normal}
+small{font:bold 15px/1.4 Sora,Arial;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:18px}
+p{max-width:48ch;margin:16px 0 26px}
+.btn{display:inline-block;background:#2c47df;color:white;font-size:19px;letter-spacing:-.02em;border-radius:100px;text-decoration:none;padding:19px 26px;font-weight:bold}
+.art{position:relative;background:#364ff1;overflow:hidden;border-radius:32px;aspect-ratio: .9;isolation:isolate}
+.art:before{content:"10";font:800 min(32vw,440px)/1 Sora;letter-spacing:-.12em;color:#526aff;position:absolute;left:0;top:-7%}
+.art img{position:absolute;width:51%;border:6px solid #12162b;border-radius:15% / 7%;box-shadow:0 20px 40px #06125555;top:12%;left:10%;transform:rotate(-8deg)}
+.art img+img{left:47%;top:29%;transform:rotate(8deg)}
+.dark{background:#111833;color:#fbfaf4}
+.dark small{color:#bdcaff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px 6%;margin-top:40px}
+article{border-top:1px solid #ffffff52;padding-top:26px}
+article p{color:#e0e3f2;margin-bottom:0}
+.strip{display:flex;gap:3%;margin-top:44px;justify-content:center}
+.strip a{width:30%;font-size:17px;text-align:center}
+.strip img{width:100%;display:block;border-radius:12% / 5.5%;margin-bottom:12px}
+details{border-top:1px solid #aeafbb}
+details:first-of-type{margin-top:40px}
+summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:26px 0;cursor:pointer;font-weight:bold;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#304be0}
+details[open] summary:after{content:"−"}
+details p{max-width:64ch;margin-top:0}
+.blue{background:#253dc5;color:white}
+.blue p{max-width:60ch}
+.links{justify-content:flex-start;flex-wrap:wrap;font-weight:bold}
+footer{padding:32px 0;font-size:17px}
+@media(max-width:760px){
+header{font-size:14px}.brand{font-size:22px}.brand img{width:26px}
+.hero,.grid{display:block}.hero{padding:40px 0}.art{margin-top:34px;aspect-ratio:1.13}.art:before{font-size:72vw}
+h1{font-size:clamp(35px,11.6vw,72px)}article{margin-top:32px}
+.strip{overflow:auto;justify-content:start;gap:18px;scroll-snap-type:x mandatory;padding-bottom:16px}
+.strip a{flex:none;width:min(70%,246px);scroll-snap-align:start}
+footer{flex-wrap:wrap}nav{gap:12px}@media(max-width:360px){header{font-size:12px}.brand{font-size:18px}}
+}
+</style>
+<header><div class="brand"><img src="logo-mark.svg" alt="">improvam</div><nav><a href="#app">App tour</a><a href="#reels">Reel ideas</a></nav></header>
+<main>
+<section class="hero">
+<div><small>Creator guide &nbsp; / &nbsp; Improvam</small>
+<h1>Got it wrong?<br><em>Try it tomorrow.</em></h1>
+<p>Improvam helps students prepare for Indian government exams. It brings back questions they missed, right when it’s time to practise again.</p>
+<a class="btn" href="#reels">See 5 Reel scripts ↓</a></div>
+<div class="art"><img src="today.webp" alt="SSC CHSL daily practice showing four of ten answered"><img src="revise.webp" alt="Revise screen with 15 mistakes saved"></div>
+</section>
+<div class="dark"><section id="app">
+<small>Inside the mobile app</small><h2>What does a student do each day?</h2>
+<div class="grid">
+<article><h3>01 &nbsp; Pick an exam</h3><p>Open <b>Exam tracker</b>, answer a few questions and explore possible matches. Track an exam to follow its dates. Check the official notice for eligibility.</p></article>
+<article><h3>02 &nbsp; Start Daily 10</h3><p>For a tracked exam, try up to ten questions. Improvam puts mistakes due for review first, then fills the remaining spots with fresh questions when available.</p></article>
+<article><h3>03 &nbsp; Fix a mistake</h3><p>Wrong and skipped quiz answers go into <b>Revise</b>. Try again tomorrow. Get it right and it comes back three days later, then seven days after that. Get all three reviews right to clear it.</p></article>
+<article><h3>04 &nbsp; Study a weak topic</h3><p>Open <b>Syllabus</b> and choose a topic with a lesson. Read a few cards, then try a quick check. For example, a geography lesson on India’s location ends with five questions.</p></article>
+<article><h3>05 &nbsp; Catch up on news</h3><p>Scan one-line headlines in <b>Today’s current affairs</b>. For more context, open the short news cards and swipe through them or let them play automatically.</p></article>
+<article><h3>06 &nbsp; Review the score</h3><p>The quiz result shows the score, time taken and questions missed. Tap the redo option to retry just those questions while the explanation is still fresh.</p></article>
+</div>
+<div class="strip"><a href="lesson.webp"><img loading="lazy" src="lesson.webp" alt="Geography lesson with quick check">Lesson ↗</a><a href="result.webp"><img loading="lazy" src="result.webp" alt="Quiz result with redo option">Quiz result ↗</a><a href="read.webp"><img loading="lazy" src="read.webp" alt="News story with playback timer">News card ↗</a></div>
+</section></div>
+<section id="reels"><small>Ready to film &nbsp; / &nbsp; 15–25 seconds</small><h2>Five hooks in Hinglish.</h2>
+<p>Tap a hook for the script. Record your own screen and hide personal details.</p>
+<details open><summary>“Kal jo sawaal galat hua tha, aaj yaad hai?”</summary>
+<p><b>0–5s</b> &nbsp; Show a question you missed yesterday. Cover the answer. “Pehle tum try karo.”</p>
+<p><b>5–15s</b> &nbsp; Open Revise and answer it. “Improvam ne kal ki galti aaj phir poochhi. Sahi hua toh teen din baad phir se aayega.”</p>
+<p><b>15–20s</b> &nbsp; Reveal the answer. “Tumne kaunsa option chuna tha?”</p></details>
+<details><summary>“SSC ki taiyaari karni hai, par aaj kya padhu?”</summary>
+<p><b>Open</b> on a desk full of notes. “Roz topic decide karne mein hi time nikal jaata hai.”</p><p><b>Show</b> your tracked exam and Daily 10. “Pehle purani galtiyon ka revision, phir naye sawaal.”</p><p><b>Close</b> on your actual score. “Kal dekhte hain kitne sahi hote hain.”</p></details>
+<details><summary>“Ek exam ka form bhara. Aur kis ke liye apply kar sakte ho?”</summary>
+<p><b>Show</b> Exam tracker with sample details. “Maine apni qualification daali aur ye exams dikhe.”</p><p><b>Pick</b> one result and open its notice. “Eligibility official notice se check karo, phir dates track kar lo.”</p></details>
+<details><summary>“Geography padhi hai? Bina dekhe batao, India ke west mein kaunsa samundar hai?”</summary>
+<p><b>Pause</b> for three seconds. “Arabian Sea! Ab dekhte hain baaki kitne aate hain.”</p><p><b>Show</b> the India geography cards and open Quick check. “Paanch sawaal hain. Tumhara target kya hai?”</p></details>
+<details><summary>“Teen sawaal, teen languages. Tum kis mein try karoge?”</summary>
+<p><b>Open</b> the <a href="https://www.improvam.com/test-series">free web sample</a>. Switch one question between English, Hindi and Gujarati.</p><p><b>Ask</b> viewers to choose an option, then show the explanation. “Sirf answer nahi, reason bhi dekho. Ab agla sawaal khud try karo.”</p></details>
+</section>
+<div class="blue"><section><h2>What’s free on the web?</h2>
+<p>On the <a href="https://www.improvam.com/govt-exams">website</a>, browse exam notices, dates and syllabus details. Try the <a href="https://www.improvam.com/test-series">three-question sample</a> without signing in.</p>
+<p>In the web app, choose a supported exam such as TNTET or HTET, set a goal of 5, 10 or 15 questions a day and review mistakes for free.</p>
+<p><b>Study Pass is paid.</b> It adds eight tests with 80 questions in total and 10-minute web drills that prioritise missed chapters for selected exams.</p>
+<p>Film the version you use. These screenshots show the iPhone app. Screens and available lessons can vary by device, release and exam.</p>
+<div class="links"><a href="https://play.google.com/store/apps/details?id=com.improvam.app">Android ↗</a><a href="https://apps.apple.com/in/app/improvam/id6767513847">iPhone ↗</a><a href="https://app.improvam.com/">Web app ↗</a></div>
+</section></div></main>
+<footer>Improvam Creator Guide <a href="#app">Back to app tour ↑</a></footer>
+</html>
