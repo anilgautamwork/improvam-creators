@@ -31,6 +31,11 @@ p{max-width:48ch;margin:16px 0 26px}
 .art:before{content:"10";font:800 min(32vw,440px)/1 Sora;letter-spacing:-.12em;color:#526aff;position:absolute;left:0;top:-7%}
 .art img{position:absolute;width:51%;border:6px solid #12162b;border-radius:15% / 7%;box-shadow:0 20px 40px #06125555;top:12%;left:10%;transform:rotate(-8deg)}
 .art img+img{left:47%;top:29%;transform:rotate(8deg)}
+#about{border-top:1px solid #bcbcc6}
+.story{display:grid;grid-template-columns:1fr 2fr;gap:0 6%;margin:32px 0 8px}
+.story>*{border-top:1px solid #bcbcc6;padding:32px 0}
+.story p{max-width:58ch;margin:0 0 20px}
+.story a{color:#263fc5}
 .dark{background:#111833;color:#fbfaf4}
 .dark small{color:#bdcaff}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px 6%;margin-top:40px}
@@ -52,28 +57,50 @@ details p{max-width:64ch;margin-top:0}
 footer{padding:32px 0;font-size:17px}
 @media(max-width:760px){
 header{font-size:14px}.brand{font-size:22px}.brand img{width:26px}
-.hero,.grid{display:block}.hero{padding:40px 0}.art{margin-top:34px;aspect-ratio:1.13}.art:before{font-size:72vw}
+.hero,.grid,.story{display:block}.story h3{padding:24px 0 16px}.story div{padding:0 0 12px;border:0}.hero{padding:40px 0}.art{margin-top:34px;aspect-ratio:1.13}.art:before{font-size:72vw}
 h1{font-size:clamp(35px,11.6vw,72px)}article{margin-top:32px}
 .strip{overflow:auto;justify-content:start;gap:18px;scroll-snap-type:x mandatory;padding-bottom:16px}
 .strip a{flex:none;width:min(70%,246px);scroll-snap-align:start}
 footer{flex-wrap:wrap}nav{gap:12px}@media(max-width:360px){header{font-size:12px}.brand{font-size:18px}}
 }
 </style>
-<header><div class="brand"><img src="logo-mark.svg" alt="">improvam</div><nav><a href="#app">App tour</a><a href="#reels">Reel ideas</a></nav></header>
+<header><div class="brand"><img src="logo-mark.svg" alt="">improvam</div><nav><a href="#about">Overview</a><a href="#reels">Reel ideas</a></nav></header>
 <main>
 <section class="hero">
 <div><small>Creator guide &nbsp; / &nbsp; Improvam</small>
-<h1>Got it wrong?<br><em>Try it tomorrow.</em></h1>
-<p>Improvam helps students prepare for Indian government exams. It brings back questions they missed, right when it’s time to practise again.</p>
-<a class="btn" href="#reels">See 5 Reel scripts ↓</a></div>
+<h1>What is<br><em>Improvam?</em></h1>
+<p>Improvam is a website and study app for students preparing for government exams in India. It helps them find exams they may qualify for, decide what to study today and revisit questions they got wrong.</p>
+<a class="btn" href="#about">Explore the features ↓</a></div>
 <div class="art"><img src="today.webp" alt="SSC CHSL daily practice showing four of ten answered"><img src="revise.webp" alt="Revise screen with 15 mistakes saved"></div>
+</section>
+<section id="about">
+<small>How students use Improvam</small>
+<h2>From finding an exam to revising for it.</h2>
+<div class="story">
+<h3>What’s on the website?</h3>
+<div>
+<p>A student who just finished Class 12 might know they want a government job but have no idea which exams to take. On <a href="https://www.improvam.com/">Improvam.com</a>, they can enter their age, qualification, state and category to get a shortlist. They can then check application deadlines, the syllabus, previous cut-offs where available and the official notice to confirm eligibility.</p>
+<p>Students preparing for SSC, UPSC, banking, railways, teaching and state exams can find <a href="https://www.improvam.com/pyq">previous papers</a>, read current affairs and try <a href="https://www.improvam.com/mock-tests">short practice sets</a> with explanations. The <a href="https://www.improvam.com/tools">free tools</a> help with practical tasks too, like checking age on a cut-off date, resizing a signature for a form or testing Hindi and English typing speed.</p>
+</div>
+<h3>What does the mobile app do?</h3>
+<div>
+<p>Once a student picks an exam, the app gives them a place to study each day. They can track dates, work through short lessons, practise questions from past papers, follow the news and see how fast and accurately they answer. <b>Daily 10</b> starts with questions due for revision and adds new ones for their exam.</p>
+<p>Imagine getting a geography question wrong on Monday. The app saves it in <b>Revise</b> and asks again on Tuesday. Answer correctly and it comes back on Friday, then the following Friday if you get it right again. That’s a useful sequence to film because it shows how the app helps students remember what they study.</p>
+</div>
+<h3>Can students study on a laptop?</h3>
+<div>
+<p>Yes. The <a href="https://app.improvam.com/">web app</a> runs in a browser. For selected exams, students can choose a paper, set a daily question target, practise individual chapters and review mistakes for free. For example, a teacher exam candidate can choose a five-question goal and finish it between classes.</p>
+<p>The <a href="https://www.improvam.com/test-series">test series</a> starts with a free sample in English, Hindi or Gujarati. The paid Study Pass adds eight tests and timed web revision for selected chapters. Check the version you’re filming because features vary by exam and device.</p>
+</div>
+</div>
+<a class="btn" href="#reels">See 5 Reel scripts ↓</a>
 </section>
 <div class="dark"><section id="app">
 <small>Inside the mobile app</small><h2>What does a student do each day?</h2>
 <div class="grid">
 <article><h3>01 &nbsp; Pick an exam</h3><p>Open <b>Exam tracker</b>, answer a few questions and explore possible matches. Track an exam to follow its dates. Check the official notice for eligibility.</p></article>
 <article><h3>02 &nbsp; Start Daily 10</h3><p>For a tracked exam, try up to ten questions. Improvam puts mistakes due for review first, then fills the remaining spots with fresh questions when available.</p></article>
-<article><h3>03 &nbsp; Fix a mistake</h3><p>Wrong and skipped quiz answers go into <b>Revise</b>. Try again tomorrow. Get it right and it comes back three days later, then seven days after that. Get all three reviews right to clear it.</p></article>
+<article><h3>03 &nbsp; Fix a mistake</h3><p>Open <b>Revise</b> to see wrong and skipped questions. Get a question right at all three scheduled reviews to clear it. A wrong answer starts the cycle again tomorrow.</p></article>
 <article><h3>04 &nbsp; Study a weak topic</h3><p>Open <b>Syllabus</b> and choose a topic with a lesson. Read a few cards, then try a quick check. For example, a geography lesson on India’s location ends with five questions.</p></article>
 <article><h3>05 &nbsp; Catch up on news</h3><p>Scan one-line headlines in <b>Today’s current affairs</b>. For more context, open the short news cards and swipe through them or let them play automatically.</p></article>
 <article><h3>06 &nbsp; Review the score</h3><p>The quiz result shows the score, time taken and questions missed. Tap the redo option to retry just those questions while the explanation is still fresh.</p></article>
@@ -95,11 +122,9 @@ footer{flex-wrap:wrap}nav{gap:12px}@media(max-width:360px){header{font-size:12px
 <details><summary>“Teen sawaal, teen languages. Tum kis mein try karoge?”</summary>
 <p><b>Open</b> the <a href="https://www.improvam.com/test-series">free web sample</a>. Switch one question between English, Hindi and Gujarati.</p><p><b>Ask</b> viewers to choose an option, then show the explanation. “Sirf answer nahi, reason bhi dekho. Ab agla sawaal khud try karo.”</p></details>
 </section>
-<div class="blue"><section><h2>What’s free on the web?</h2>
-<p>On the <a href="https://www.improvam.com/govt-exams">website</a>, browse exam notices, dates and syllabus details. Try the <a href="https://www.improvam.com/test-series">three-question sample</a> without signing in.</p>
-<p>In the web app, choose a supported exam such as TNTET or HTET, set a goal of 5, 10 or 15 questions a day and review mistakes for free.</p>
-<p><b>Study Pass is paid.</b> It adds eight tests with 80 questions in total and 10-minute web drills that prioritise missed chapters for selected exams.</p>
-<p>Film the version you use. These screenshots show the iPhone app. Screens and available lessons can vary by device, release and exam.</p>
+<div class="blue"><section><h2>Where to send viewers</h2>
+<p>For the job finder, share the <a href="https://www.improvam.com/tools/govt-job-finder">free eligibility tool</a>. For a quiz challenge, share the <a href="https://www.improvam.com/test-series">free three-question sample</a>. For Daily 10, show the mobile app.</p>
+<p>These screenshots show the iPhone app. Use your own results and check dates against the official notice before posting.</p>
 <div class="links"><a href="https://play.google.com/store/apps/details?id=com.improvam.app">Android ↗</a><a href="https://apps.apple.com/in/app/improvam/id6767513847">iPhone ↗</a><a href="https://app.improvam.com/">Web app ↗</a></div>
 </section></div></main>
 <footer>Improvam Creator Guide <a href="#app">Back to app tour ↑</a></footer>
